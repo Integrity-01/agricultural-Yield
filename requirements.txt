@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+xgboost
+lightgbm
+pandas
+numpy
+matplotlib
+requests
